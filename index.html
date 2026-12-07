@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chop'Elec — Maquette du site</title>
+<meta name="description" content="Maquette à valider du futur site de Chop'Elec, électricien à Montholon (Yonne).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="img/logo-chopelec-tete.webp" type="image/webp">
+</head>
+<body>
+
+<!-- Barre de maquette : navigation entre les écrans à valider -->
+<div class="mq" role="navigation" aria-label="Écrans de la maquette">
+  <span class="mq__tag">Maquette à valider</span>
+  <div class="mq__links">
+    <a href="#accueil" data-route="accueil">Accueil</a>
+    <a href="#prestation" data-route="prestation">Page prestation</a>
+    <a href="#devis" data-route="devis">Assistant devis</a>
+    <a href="#panne" data-route="panne">Parcours panne</a>
+  </div>
+</div>
+
+<header class="hd" id="top">
+  <a class="brand" href="#accueil" aria-label="Chop'Elec, accueil"><img class="brand__logo" src="img/logo-chopelec-tete.webp" alt="Chop'Elec, électricité générale" width="495" height="172"></a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#prestations">Prestations</a>
+    <a href="#maison">La maison électrique</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#artisan">L'artisan</a>
+    <a href="#zones">Zones</a>
+    <a href="#conseils">Conseils</a>
+  </nav>
+  <div class="hd__cta">
+    <a class="pill pill--ghost" href="tel:+33613476276"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h3.5l1.5 4.5-2 1.5a11 11 0 0 0 7 7l1.5-2L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span>06 13 47 62 76</span></a>
+    <a class="pill pill--orange" href="#devis">Demander un devis</a>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu mobile">
+    <a href="#prestations">Prestations</a>
+    <a href="#maison">La maison électrique</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#artisan">L'artisan</a>
+    <a href="#zones">Zones d'intervention</a>
+    <a href="#conseils">Conseils</a>
+    <a href="#panne">Une panne ?</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="btn btn--orange" href="#devis">Demander un devis</a>
+    <a class="btn btn--line-light" href="tel:+33613476276">Appeler le 06 13 47 62 76</a>
+  </div>
+</div>
+
+<!-- ============================ ACCUEIL ============================ -->
+<main class="view" data-view="accueil">
+
+  <!-- HERO : la maison s'illumine au défilement -->
+  <section class="hero scene" id="hero" data-scene="hero" aria-label="Présentation">
+    <div class="hero__stick">
+      <div class="cover" data-cover data-aspect="1.5" data-pos-x="0.74" data-pos-y="0.5">
+        <img class="cover__img hero__off" src="img/maison-off-2400.webp" srcset="img/maison-off-1400.webp 1400w, img/maison-off-2400.webp 2400w" sizes="100vw" alt="">
+        <img class="cover__img hero__lit" src="img/maison-lit-2400.webp" srcset="img/maison-lit-1400.webp 1400w, img/maison-lit-2400.webp 2400w" sizes="100vw" alt="Maison contemporaine au crépuscule, éclairée de l'intérieur et en façade">
+        <svg class="hero__wires" viewBox="0 0 2400 1600" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" stroke-linecap="round" stroke-width="5">
+            <path class="hw" stroke="#2C64E0" d="M-60 1478 H 820 C 1040 1478 1150 1420 1230 1300 L 1290 1010"/>
+            <path class="hw" stroke="#E2442F" d="M-60 1490 H 822 C 1046 1490 1160 1430 1241 1305 L 1301 1013"/>
+            <path class="hw" stroke="#F2C230" d="M-60 1502 H 824 C 1052 1502 1170 1440 1252 1310 L 1312 1016"/>
+            <path class="hw" stroke="#9AA0A6" d="M-60 1514 H 826 C 1058 1514 1180 1450 1263 1315 L 1323 1019"/>
+          </g>
+          <circle class="hero__spark" r="9" cx="-100" cy="-100"/>
+        </svg>
+        <div class="hs" style="--x:.73;--y:.392" data-at=".62"><span class="hs__dot"></span><span class="hs__lbl">Ruban LED sous débord de toit</span></div>
+        <div class="hs hs--down" style="--x:.548;--y:.6" data-at=".7"><span class="hs__dot"></span><span class="hs__lbl">Éclairage de façade encastré</span></div>
+        <div class="hs" style="--x:.78;--y:.515" data-at=".78"><span class="hs__dot"></span><span class="hs__lbl">Circuits intérieurs &amp; commandes</span></div>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__in">
+        <p class="hero__loc"><span class="dot-live"></span>Électricien à Montholon · Yonne (89)</p>
+        <h1 class="hero__h">L'énergie au service de votre quotidien.</h1>
+        <p class="hero__sub">Votre électricien à Montholon, pour vos installations, vos rénovations et vos besoins en électricité.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--orange" href="#devis">Demander un devis <svg class="i" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--line-light" href="tel:+33613476276"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h3.5l1.5 4.5-2 1.5a11 11 0 0 0 7 7l1.5-2L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Appeler</a>
+        </div>
+        <dl class="hero__facts">
+          <div><dt>Google</dt><dd><span class="stars" aria-hidden="true">★★★★★</span> 5/5</dd></div>
+          <div><dt>Avis clients</dt><dd>21 avis</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+33613476276">06 13 47 62 76</a></dd></div>
+        </dl>
+      </div>
+      <div class="hero__meter" aria-hidden="true"><span>Mise sous tension</span><i><b></b></i></div>
+    </div>
+  </section>
+
+  <!-- MANIFESTE / ARTISAN -->
+  <section class="band ivory intro" id="artisan">
+    <div class="wrap intro__grid">
+      <div class="intro__txt reveal">
+        <p class="kicker"><svg class="kbolt" viewBox="0 0 14 24" aria-hidden="true"><path d="M9.2 0 0 13.6h5.6L3.6 24 14 9.4H8.2L9.2 0Z"/></svg>Chop'Elec, électricité générale</p>
+        <h2 class="h2">Un artisan seul aux commandes, du premier câble à la mise en service.</h2>
+        <p class="lead">Alban a créé Chop'Elec en 2025 à Montholon. Il intervient chez les particuliers, les professionnels et les exploitations de l'Yonne : installation, rénovation, dépannage, éclairage, interphonie, ventilation et motorisation de portails.</p>
+        <p class="body">Ses clients parlent d'un travail « très propre », d'un « délai exceptionnel » et d'un électricien « très réactif et sérieux ». Sur les murs en pierre comme dans les locaux neufs, chaque conduit est posé droit et chaque circuit repéré.</p>
+        <ul class="facts">
+          <li><b>5/5</b><span>note Google</span></li>
+          <li><b>21</b><span>avis clients</span></li>
+          <li><b>89</b><span>Montholon, Yonne</span></li>
+        </ul>
+      </div>
+      <figure class="intro__ph1 reveal"><img src="img/grange-nuit-1280.webp" alt="Grange en pierre éclairée de nuit par deux projecteurs installés par Chop'Elec" loading="lazy"><figcaption>Éclairage de cour, réalisation Chop'Elec</figcaption></figure>
+      <figure class="intro__ph2 reveal"><img src="img/poutres-led-1080.webp" alt="Réglettes LED sous une charpente ancienne" loading="lazy"><figcaption>Réglettes LED sous charpente</figcaption></figure>
+    </div>
+    <svg class="wire-div" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke-width="2.2" stroke-linecap="round" class="draw">
+        <path stroke="#2C64E0" d="M-10 30 H 980 a 40 40 0 0 1 40 40 v 0 a 40 40 0 0 0 40 40 H 1460"/>
+        <path stroke="#E2442F" d="M-10 37 H 977 a 36 36 0 0 1 36 36 v 0 a 36 36 0 0 0 36 36 H 1460"/>
+        <path stroke="#F2C230" d="M-10 44 H 974 a 32 32 0 0 1 32 32 v 0 a 32 32 0 0 0 32 32 H 1460"/>
+        <path stroke="#9AA0A6" d="M-10 51 H 971 a 28 28 0 0 1 28 28 v 0 a 28 28 0 0 0 28 28 H 1460"/>
+      </g>
+    </svg>
+  </section>
+
+  <!-- SIGNATURE 1 : LA MAISON ÉLECTRIQUE -->
+  <section class="band white house" id="maison">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><svg class="kbolt" viewBox="0 0 14 24" aria-hidden="true"><path d="M9.2 0 0 13.6h5.6L3.6 24 14 9.4H8.2L9.2 0Z"/></svg>La maison électrique</p>
+        <h2 class="h2">Touchez une pièce&nbsp;: le courant part du tableau et l'allume.</h2>
+      </div>
+      <div class="house__grid">
+        <div class="house__fig">
+          <svg class="hx" viewBox="0 0 1200 720" role="img" aria-label="Coupe d'une maison montrant les prestations de Chop'Elec par pièce">
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="20%" r="80%"><stop offset="0" stop-color="#FFD9A8"/><stop offset=".55" stop-color="#FCEBD3"/><stop offset="1" stop-color="#F5F3EE"/></radialGradient>
+              <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#D9D5CC" stroke-width="2"/></pattern>
+              <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+            </defs>
+            <!-- sol -->
+            <rect x="0" y="600" width="1200" height="40" fill="url(#hatch)"/>
+            <line x1="0" y1="600" x2="1200" y2="600" stroke="#171A1D" stroke-width="2"/>
+            <!-- pièces (zones allumables) -->
+            <g class="rooms">
+              <rect class="room" data-z="tableau" x="230" y="410" width="190" height="190"/>
+              <rect class="room" data-z="eclairage" x="420" y="410" width="320" height="190"/>
+              <rect class="room" data-z="prises" x="740" y="410" width="190" height="190"/>
+              <rect class="room" data-z="renovation" x="230" y="250" width="330" height="160"/>
+              <rect class="room" data-z="connectes" x="560" y="250" width="370" height="160"/>
+              <path class="room" data-z="ventilation" d="M214 250 L580 78 L946 250Z"/>
+              <rect class="room room--out" data-z="exterieur" x="960" y="430" width="220" height="170"/>
+            </g>
+            <!-- structure -->
+            <g fill="none" stroke="#171A1D" stroke-width="3" stroke-linejoin="round">
+              <path d="M196 258 L580 68 L964 258"/>
+              <path d="M230 250 V600 M930 250 V600 M230 250 H930 M230 410 H930"/>
+              <path d="M420 410 V600 M740 410 V600 M560 250 V410" stroke-width="2"/>
+            </g>
+            <!-- charpente -->
+            <g stroke="#858B91" stroke-width="2" fill="none">
+              <path d="M300 214 L580 118 L860 214 M330 250 L430 170 M830 250 L730 170 M580 118 V250"/>
+            </g>
+            <!-- réglettes LED combles -->
+            <g class="lamp" data-z="eclairage"><rect x="360" y="196" width="80" height="6" rx="3"/><rect x="720" y="196" width="80" height="6" rx="3"/></g>
+            <!-- VMC -->
+            <g class="obj" data-z="ventilation"><rect x="640" y="214" width="70" height="30" rx="4"/><circle cx="675" cy="229" r="9"/><path d="M710 229 H760"/></g>
+            <!-- tableau -->
+            <g class="obj obj--panel"><rect x="288" y="452" width="56" height="74" rx="4"/><path d="M296 470h40M296 488h40M296 506h40"/></g>
+            <!-- séjour : suspensions + canapé -->
+            <g class="obj" data-z="eclairage"><path d="M520 410 V444 M640 410 V444"/><path d="M500 456 h40 l-8 -12 h-24z M620 456 h40 l-8 -12 h-24z"/><rect x="470" y="540" width="170" height="40" rx="8"/><rect x="470" y="524" width="40" height="56" rx="8"/></g>
+            <g class="lamp" data-z="eclairage"><ellipse cx="520" cy="470" rx="34" ry="12"/><ellipse cx="640" cy="470" rx="34" ry="12"/></g>
+            <!-- cuisine -->
+            <g class="obj" data-z="prises"><rect x="760" y="530" width="150" height="70"/><path d="M770 530 v-6 h40 v6"/><rect x="790" y="470" width="22" height="22" rx="4"/><rect x="850" y="470" width="22" height="22" rx="4"/></g>
+            <!-- chambre (rénovation) -->
+            <g class="obj" data-z="renovation"><rect x="270" y="350" width="170" height="44" rx="6"/><rect x="270" y="334" width="40" height="60" rx="6"/><path d="M480 300 v40" stroke-dasharray="4 5"/><rect x="470" y="300" width="20" height="26" rx="3"/></g>
+            <!-- bureau (connectés) -->
+            <g class="obj" data-z="connectes"><rect x="700" y="350" width="160" height="10"/><path d="M720 360 v34 M840 360 v34"/><rect x="740" y="318" width="60" height="32" rx="3"/><circle cx="610" cy="320" r="14"/><path d="M604 320 a6 6 0 0 1 12 0"/></g>
+            <!-- extérieur : portail, interphone, caméra -->
+            <g class="obj" data-z="exterieur"><path d="M1010 600 V500 M1150 600 V500 M1010 520 H1150 M1010 580 H1150 M1040 520 v60 M1070 520 v60 M1100 520 v60 M1125 520 v60"/><rect x="988" y="520" width="14" height="22" rx="2"/><path d="M930 270 l26 -8 v18 z"/></g>
+            <!-- gaine montante (installation) -->
+            <g class="obj" data-z="installation"><path d="M366 526 V430 H380 V262 H540" stroke-width="5" stroke="#B9BCC0"/></g>
+            <!-- câbles orange : depuis le tableau vers chaque zone -->
+            <g class="runs" fill="none" stroke="#FF5C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+              <path data-run="tableau" d="M316 526 V560 H404"/>
+              <path data-run="installation" d="M344 470 H372 V430 H386 V262 H900"/>
+              <path data-run="eclairage" d="M344 470 H372 V420 H580 V412 M372 420 H400 V230 H400 L400 206"/>
+              <path data-run="prises" d="M344 500 H760 V482 H790 M790 482 H850"/>
+              <path data-run="renovation" d="M344 460 H372 V300 H470"/>
+              <path data-run="connectes" d="M344 460 H372 V270 H610 V306"/>
+              <path data-run="ventilation" d="M344 460 H372 V240 H675 V238"/>
+              <path data-run="exterieur" d="M344 512 H372 V594 H995 V542"/>
+            </g>
+          </svg>
+          <!-- points interactifs (vrais boutons) -->
+          <div class="hx__pts">
+            <button type="button" class="pt" data-z="tableau" style="--x:26.5;--y:68" aria-label="Tableau électrique"><span></span></button>
+            <button type="button" class="pt" data-z="installation" style="--x:31.6;--y:47" aria-label="Installation électrique"><span></span></button>
+            <button type="button" class="pt" data-z="eclairage" style="--x:48.3;--y:62" aria-label="Éclairage"><span></span></button>
+            <button type="button" class="pt" data-z="prises" style="--x:69.5;--y:66.5" aria-label="Prises et interrupteurs"><span></span></button>
+            <button type="button" class="pt" data-z="renovation" style="--x:30;--y:42" aria-label="Rénovation"><span></span></button>
+            <button type="button" class="pt" data-z="connectes" style="--x:63;--y:45.5" aria-label="Équipements connectés"><span></span></button>
+            <button type="button" class="pt" data-z="ventilation" style="--x:56.2;--y:31.5" aria-label="Ventilation"><span></span></button>
+            <button type="button" class="pt" data-z="exterieur" style="--x:89.5;--y:75" aria-label="Extérieur : portail, interphone, vidéosurveillance"><span></span></button>
+          </div>
+        </div>
+        <aside class="house__panel" aria-live="polite">
+          <div class="hp__chips" role="tablist" aria-label="Zones de la maison"></div>
+          <div class="hp__card">
+            <p class="hp__n"></p>
+            <h3 class="hp__t"></h3>
+            <p class="hp__d"></p>
+            <ul class="hp__l"></ul>
+            <a class="link-arrow hp__a" href="#prestation">Voir la prestation <svg class="i" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESTATIONS : index éditorial -->
+  <section class="band carbon svc" id="prestations">
+    <div class="wrap">
+      <div class="sec-head sec-head--split reveal">
+        <h2 class="h2">Prestations</h2>
+        <p class="lead">Du tableau au portail, une seule personne à appeler pour toute l'électricité de la maison, du local professionnel ou de l'exploitation.</p>
+      </div>
+      <ol class="svc__list" id="svcList"></ol>
+    </div>
+    <div class="svc__float" aria-hidden="true"><img alt=""></div>
+  </section>
+
+  <!-- SIGNATURE 2 : TABLEAU 3D VUE ÉCLATÉE -->
+  <section class="panel3d scene" id="tableau" data-scene="panel" aria-label="Le tableau électrique en vue éclatée">
+    <div class="panel3d__stick">
+      <div class="panel3d__txt">
+        <p class="kicker kicker--light"><svg class="kbolt" viewBox="0 0 14 24" aria-hidden="true"><path d="M9.2 0 0 13.6h5.6L3.6 24 14 9.4H8.2L9.2 0Z"/></svg>Le cœur de l'installation</p>
+        <h2 class="h2 h2--light">Un tableau pensé module par module.</h2>
+        <ol class="p3steps">
+          <li data-step="0"><b>Coffret &amp; porte</b><span>Dimensionné avec une réserve pour vos projets.</span></li>
+          <li data-step="1"><b>Interrupteurs différentiels 30 mA</b><span>Ils protègent les personnes, rangée par rangée.</span></li>
+          <li data-step="2"><b>Disjoncteurs divisionnaires</b><span>Un calibre adapté à chaque circuit.</span></li>
+          <li data-step="3"><b>Peignes de raccordement</b><span>Des liaisons nettes, sans câblage en vrac.</span></li>
+          <li data-step="4"><b>Bornier de terre &amp; repérage</b><span>Chaque circuit étiqueté : vous savez ce que vous coupez.</span></li>
+        </ol>
+        <a class="link-arrow link-arrow--light" href="#prestation">Le tableau électrique <svg class="i" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="panel3d__view">
+        <canvas id="panelCanvas" aria-label="Tableau électrique en 3D, vue éclatée animée au défilement" role="img"></canvas>
+        <figure class="panel3d__fallback" hidden><img src="img/tableau-neuf-960.webp" alt="Tableau électrique neuf posé par Chop'Elec"><figcaption>Vue statique : tableau posé par Chop'Elec</figcaption></figure>
+        <p class="panel3d__hint" aria-hidden="true">Faites défiler pour ouvrir le tableau</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉALISATIONS + AVANT/APRÈS -->
+  <section class="band ivory works" id="realisations">
+    <div class="wrap">
+      <div class="sec-head sec-head--split reveal">
+        <h2 class="h2">Réalisations</h2>
+        <p class="lead">Uniquement des chantiers de Chop'Elec, photographiés par l'artisan. Granges, façades, cuisines, tableaux : le soin se voit jusque dans les cheminements.</p>
+      </div>
+      <div class="works__grid">
+        <figure class="w w1 reveal"><img src="img/cour-nuit-1280.webp" alt="Cour de ferme éclairée la nuit par une rangée de projecteurs" loading="lazy"><figcaption><b>Projecteurs sur bâtiments agricoles</b><span>Éclairage extérieur</span></figcaption></figure>
+        <figure class="w w2 reveal"><img src="img/prise-pierre-1080.webp" alt="Prise extérieure étanche dans une niche de mur en pierre" loading="lazy"><figcaption><b>Prise étanche dans un mur en pierre</b><span>Prises</span></figcaption></figure>
+        <figure class="w w3 reveal"><img src="img/tableau-cuisine-960.webp" alt="Tableau électrique et goulottes près d'une fenêtre" loading="lazy"><figcaption><b>Tableau et circuits de cuisine</b><span>Tableau</span></figcaption></figure>
+        <figure class="w w4 reveal"><img src="img/derivation-pierre-1280.webp" alt="Boîte de dérivation et conduits sur mur en pierre chaulé" loading="lazy"><figcaption><b>Dérivation apparente sur pierre</b><span>Installation</span></figcaption></figure>
+        <figure class="w w5 reveal"><img src="img/facade-prise-800.webp" alt="Prise étanche posée sur un bardage de façade" loading="lazy"><figcaption><b>Prise extérieure sur bardage</b><span>Local professionnel</span></figcaption></figure>
+      </div>
+
+      <div class="ba reveal" id="avant-apres">
+        <div class="ba__txt">
+          <p class="kicker"><svg class="kbolt" viewBox="0 0 14 24" aria-hidden="true"><path d="M9.2 0 0 13.6h5.6L3.6 24 14 9.4H8.2L9.2 0Z"/></svg>Avant / après</p>
+          <h3 class="h3">Reprise complète après un incendie.</h3>
+          <p class="body">Câbles fondus, liaisons d'interphone coupées, mur noirci. Les éléments brûlés ont été déposés, les liaisons reprises dans des conduits neufs et regroupées dans une boîte de dérivation accessible.</p>
+          <div class="seg" role="group" aria-label="Choisir la vue">
+            <button type="button" class="seg__b is-on" data-ba="1">Dérivation</button>
+            <button type="button" class="seg__b" data-ba="2">Liaisons interphone</button>
+          </div>
+        </div>
+        <div class="ba__fig" style="--v:50%">
+          <img class="ba__after" src="img/incendie-1-apres.webp" alt="Après : boîte de dérivation neuve et conduits blancs">
+          <div class="ba__beforeWrap"><img class="ba__before" src="img/incendie-1-avant.webp" alt="Avant : câbles brûlés sur mur noirci"></div>
+          <span class="ba__tag ba__tag--l">Avant</span><span class="ba__tag ba__tag--r">Après</span>
+          <div class="ba__handle" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE 3 : DE L'OBSCURITÉ À LA LUMIÈRE -->
+  <section class="d2l scene" id="lumiere" data-scene="d2l" aria-label="De l'obscurité à la lumière">
+    <div class="d2l__stick">
+      <div class="cover" data-cover data-aspect="1" data-pos-x="0.5" data-pos-y="0.04">
+        <img class="cover__img" src="img/salon-off-2000.webp" srcset="img/salon-off-1400.webp 1400w, img/salon-off-2000.webp 2000w" sizes="100vw" alt="">
+        <img class="cover__img d2l__lit" src="img/salon-lit-2000.webp" srcset="img/salon-lit-1400.webp 1400w, img/salon-lit-2000.webp 2000w" sizes="100vw" alt="Salon contemporain éclairé par des spots sur rail, des rubans LED et un rétroéclairage (photo d'ambiance)">
+      </div>
+      <div class="d2l__shade" aria-hidden="true"></div>
+      <div class="d2l__in">
+        <h2 class="d2l__h">Le confort commence par une installation maîtrisée.</h2>
+        <ol class="d2l__steps" aria-hidden="true">
+          <li>Spots orientables</li><li>Rubans LED intégrés</li><li>Lumière d'ambiance</li>
+        </ol>
+      </div>
+      <p class="d2l__credit">Photo d'ambiance</p>
+    </div>
+  </section>
+
+  <!-- MÉTHODE -->
+  <section class="band ivory method">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="h2">Comment se passe un chantier</h2></div>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__n">1</span><h3>Vous expliquez</h3><p>Par téléphone ou via le formulaire, avec vos photos si vous le souhaitez.</p></li>
+        <li class="reveal"><span class="steps__n">2</span><h3>Visite &amp; devis</h3><p>Alban se déplace, regarde l'existant et vous remet un devis clair.</p></li>
+        <li class="reveal"><span class="steps__n">3</span><h3>Intervention</h3><p>Travaux réalisés proprement, dans les délais convenus.</p></li>
+        <li class="reveal"><span class="steps__n">4</span><h3>Mise en service</h3><p>Contrôles, repérage du tableau et explications.</p></li>
+      </ol>
+      <svg class="steps__wire" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke-width="2" class="draw"><path stroke="#2C64E0" d="M0 8H1200"/><path stroke="#E2442F" d="M0 15H1200"/><path stroke="#F2C230" d="M0 22H1200"/><path stroke="#9AA0A6" d="M0 29H1200"/></g></svg>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="band white reviews" id="avis">
+    <div class="wrap reviews__grid">
+      <div class="reviews__score reveal">
+        <p class="score"><b>5</b><span>/5</span></p>
+        <p class="stars stars--big" aria-label="5 étoiles sur 5">★★★★★</p>
+        <p class="body">Moyenne de <b>21 avis Google</b>. Note de 5/5 également sur PagesJaunes.</p>
+        <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Chop%27elec+Montholon">Lire les avis sur Google <svg class="i" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="reviews__list">
+        <blockquote class="rv reveal"><p>« Bravo Alban pour ce travail parfait, très propre, réalisé dans un délai exceptionnel. Le sourire, la bienveillance, l'écoute sont des “plus” très agréables. Encore merci… »</p><footer><b>Anne-Marie J.</b><span>Avis Google · 5/5</span></footer></blockquote>
+        <blockquote class="rv reveal"><p>« Jeune électricien très réactif et sérieux. A pris le temps de trouver l'emplacement de la ligne téléphonique… »</p><footer><b>Client PagesJaunes</b><span>Avis PagesJaunes · 5/5</span></footer></blockquote>
+        <p class="note">Extraits réels, tronqués comme sur les plateformes. Les 21 avis seront affichés via la connexion à la fiche Google (prévue).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section class="band carbon zones" id="zones">
+    <div class="wrap zones__grid">
+      <div class="reveal">
+        <h2 class="h2 h2--light">Zones d'intervention</h2>
+        <p class="lead lead--light">Depuis Montholon (Aillant-sur-Tholon), Chop'Elec intervient dans un rayon d'environ 30 km : vallée de l'Yonne, Puisaye, Auxerrois. Plus loin, demandez simplement.</p>
+        <ul class="zones__list" id="zoneList"></ul>
+        <p class="note note--light">Zone indicative, à confirmer avec l'artisan.</p>
+      </div>
+      <div class="zones__map reveal">
+        <svg viewBox="-110 0 820 600" role="img" aria-label="Carte schématique des communes desservies autour de Montholon" id="zoneMap"></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENCE -->
+  <section class="urgent">
+    <div class="wrap urgent__in">
+      <div>
+        <h2 class="urgent__h">Une panne ? On vous guide en 30 secondes.</h2>
+        <p>Quelques questions pour vous mettre en sécurité, puis un contact direct avec Alban.</p>
+      </div>
+      <div class="urgent__ctas">
+        <a class="btn btn--dark" href="#panne">Démarrer le parcours panne</a>
+        <a class="btn btn--line-dark" href="tel:+33613476276">06 13 47 62 76</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSEILS -->
+  <section class="band ivory blog" id="conseils">
+    <div class="wrap">
+      <div class="sec-head sec-head--split reveal"><h2 class="h2">Conseils</h2><p class="lead">Des réponses simples aux questions que l'on se pose chez soi.</p></div>
+      <div class="blog__grid">
+        <article class="post reveal"><img src="img/modules-800.webp" alt="Rangée de disjoncteurs modulaires (photo d'ambiance)" loading="lazy"><p class="post__c">Tableau · 4 min</p><h3>Quand faut-il rénover son tableau électrique ?</h3><a class="post__a" href="#prestation" aria-label="Lire : Quand faut-il rénover son tableau électrique ?"></a></article>
+        <article class="post reveal"><img src="img/poutres-led-1080.webp" alt="Réglettes LED sous la charpente d'une grange" loading="lazy"><p class="post__c">Éclairage · 5 min</p><h3>Éclairer une grange ou un bâtiment ancien</h3><a class="post__a" href="#prestation" aria-label="Lire : Éclairer une grange"></a></article>
+        <article class="post reveal"><img src="img/lampe-800.webp" alt="Abat-jour éclairé dans la pénombre (photo d'ambiance)" loading="lazy"><p class="post__c">Dépannage · 3 min</p><h3>Que faire en cas de coupure de courant ?</h3><a class="post__a" href="#panne" aria-label="Lire : Que faire en cas de coupure"></a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band white faq" id="faq">
+    <div class="wrap faq__grid">
+      <h2 class="h2 reveal">Questions fréquentes</h2>
+      <div class="faq__list" id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ PAGE PRESTATION ============================ -->
+<main class="view" data-view="prestation" hidden>
+  <section class="ph">
+    <div class="wrap ph__grid">
+      <div class="ph__txt">
+        <nav class="crumbs" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>/</span><a href="#prestations">Prestations</a><span>/</span><span aria-current="page">Tableau électrique</span></nav>
+        <h1 class="ph__h">Tableau électrique à Montholon et dans l'Yonne</h1>
+        <p class="lead lead--light">Le tableau protège chaque circuit de la maison. Chop'Elec remplace les tableaux anciens ou saturés, ajoute les protections manquantes et livre un tableau lisible, repéré et prêt à évoluer.</p>
+        <div class="hero__ctas"><a class="btn btn--orange" href="#devis">Demander un devis</a><a class="btn btn--line-light" href="tel:+33613476276">06 13 47 62 76</a></div>
+      </div>
+      <figure class="ph__img"><img src="img/tableau-neuf-960.webp" alt="Tableau électrique neuf posé par Chop'Elec"><figcaption>Réalisation Chop'Elec</figcaption></figure>
+    </div>
+  </section>
+  <section class="band ivory">
+    <div class="wrap pp__grid">
+      <div>
+        <h2 class="h3">Quand faire appel à nous</h2>
+        <ul class="ticks">
+          <li>Disjoncteur qui saute souvent</li><li>Tableau ancien à fusibles</li><li>Ajout de circuits (cuisine, atelier)</li><li>Vente ou rénovation du logement</li>
+        </ul>
+        <div class="callout"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4.5M12 17.5h.01"/></svg><p>Odeur de chaud ou traces noires sur le tableau ? Ne démontez rien : coupez le circuit si possible et <a href="#panne">démarrez le parcours panne</a>.</p></div>
+      </div>
+      <ol class="pp__pts">
+        <li><b>Diagnostic visuel</b><p>État des protections, présence des différentiels 30 mA, capacité restante.</p></li>
+        <li><b>Tableau sur mesure</b><p>Nombre de rangées et de modules choisis pour votre logement et ses évolutions.</p></li>
+        <li><b>Repérage clair</b><p>Chaque disjoncteur est étiqueté : vous savez ce que vous coupez.</p></li>
+        <li><b>Réserve d'évolution</b><p>Des emplacements libres pour un futur circuit, un atelier ou des équipements.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band white">
+    <div class="wrap">
+      <h2 class="h3">Tableaux posés par Chop'Elec</h2>
+      <div class="pp__works">
+        <figure><img src="img/tableau-neuf-960.webp" alt="Tableau neuf fixé au mur" loading="lazy"><figcaption>Tableau neuf avec goulotte</figcaption></figure>
+        <figure><img src="img/tableau-cuisine-960.webp" alt="Tableau ouvert près d'une fenêtre" loading="lazy"><figcaption>Tableau et circuits de cuisine</figcaption></figure>
+        <figure><img src="img/tableau-cable-382.webp" alt="Tableau câblé, rangées de disjoncteurs" loading="lazy"><figcaption>Câblage en cours, rangées repérées</figcaption></figure>
+        <figure><img src="img/gaine-technique-382.webp" alt="Gaine technique dans une cave voûtée" loading="lazy"><figcaption>Gaine technique en cave voûtée</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="band ivory">
+    <div class="wrap faq__grid">
+      <h2 class="h3">Questions sur le tableau</h2>
+      <div class="faq__list">
+        <details class="qa"><summary>Quand faut-il changer son tableau électrique ?<span class="qa__ic" aria-hidden="true"></span></summary><p>Les signes fréquents : fusibles anciens, absence de différentiel 30 mA, disjonctions répétées, échauffement ou manque de place pour de nouveaux circuits. Une visite permet de trancher.</p></details>
+        <details class="qa"><summary>Combien de temps dure le remplacement ?<span class="qa__ic" aria-hidden="true"></span></summary><p>Cela dépend du nombre de circuits et de l'état de l'installation. La durée et la coupure de courant sont annoncées dans le devis. <em>(Réponse à valider avec l'artisan.)</em></p></details>
+      </div>
+    </div>
+  </section>
+  <section class="band carbon">
+    <div class="wrap rel">
+      <h2 class="h3 h2--light">Prestations liées</h2>
+      <div class="rel__grid">
+        <a class="rel__c" href="#maison"><svg class="i" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg><b>Rénovation électrique</b><span>Remise à niveau d'une installation ancienne.</span></a>
+        <a class="rel__c" href="#panne"><svg class="i" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5.2 4.9L21 13l-3 3-1.6-1.3a4 4 0 0 0-4.9-5.2L5 17l2 2 7.5-7.5M14.5 6.5 17 4l3 3-2.5 2.5"/></svg><b>Dépannage électrique</b><span>Panne, disjoncteur qui saute, prise qui chauffe.</span></a>
+        <a class="rel__c" href="#maison"><svg class="i" viewBox="0 0 24 24"><path d="M3 7h7a4 4 0 0 1 4 4v2a4 4 0 0 0 4 4h3"/><path d="M3 4.5v5M21 14.5v5"/></svg><b>Installation électrique</b><span>Neuf, extension, bâtiment agricole.</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ ASSISTANT DEVIS ============================ -->
+<main class="view" data-view="devis" hidden>
+  <section class="band ivory wiz">
+    <div class="wrap wiz__grid">
+      <div class="wiz__main">
+        <p class="sim">Maquette · envoi simulé</p>
+        <h1 class="h2">Votre demande de devis</h1>
+        <p class="lead">Cinq étapes, deux minutes. Vos réponses aident Alban à préparer la visite.</p>
+        <div class="wiz__bar" aria-hidden="true"><i style="--s:1"></i></div>
+        <form id="wiz" novalidate>
+          <fieldset class="wst is-on" data-st="1">
+            <legend>1. Quel est votre besoin ?</legend>
+            <div class="opts opts--3" id="optNeed"></div>
+          </fieldset>
+          <fieldset class="wst" data-st="2">
+            <legend>2. Où se situent les travaux ?</legend>
+            <div class="opts opts--4">
+              <label class="opt"><input type="radio" name="bien" value="Maison"><span><svg class="i" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>Maison</span></label>
+              <label class="opt"><input type="radio" name="bien" value="Appartement"><span><svg class="i" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8l8 2v11M2 21h20"/></svg>Appartement</span></label>
+              <label class="opt"><input type="radio" name="bien" value="Local professionnel"><span><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V4h8v3"/></svg>Local pro</span></label>
+              <label class="opt"><input type="radio" name="bien" value="Bâtiment agricole"><span><svg class="i" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6v11H3V10Z"/><path d="M8 21v-7h8v7M8 14l8 7M16 14l-8 7"/></svg>Bâtiment agricole</span></label>
+            </div>
+            <p class="wq">Âge de l'installation</p>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="age" value="Moins de 15 ans"><span>Moins de 15 ans</span></label>
+              <label class="chip"><input type="radio" name="age" value="15 à 30 ans"><span>15 à 30 ans</span></label>
+              <label class="chip"><input type="radio" name="age" value="Plus de 30 ans"><span>Plus de 30 ans</span></label>
+              <label class="chip"><input type="radio" name="age" value="Je ne sais pas"><span>Je ne sais pas</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="wst" data-st="3">
+            <legend>3. Quand souhaitez-vous intervenir ?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="delai" value="Dès que possible"><span>Dès que possible</span></label>
+              <label class="chip"><input type="radio" name="delai" value="Dans le mois"><span>Dans le mois</span></label>
+              <label class="chip"><input type="radio" name="delai" value="Dans les 3 mois"><span>Dans les 3 mois</span></label>
+              <label class="chip"><input type="radio" name="delai" value="Je prépare un projet"><span>Je prépare un projet</span></label>
+            </div>
+            <label class="fld"><span>Commune des travaux</span><input name="commune" list="communes" autocomplete="address-level2" placeholder="Ex. Aillant-sur-Tholon"></label>
+            <datalist id="communes"></datalist>
+            <label class="fld"><span>Décrivez votre projet en quelques mots</span><textarea name="message" rows="4" placeholder="Ex. remplacer un tableau à fusibles et ajouter un circuit pour la plaque de cuisson."></textarea></label>
+          </fieldset>
+          <fieldset class="wst" data-st="4">
+            <legend>4. Ajoutez des photos du chantier (facultatif)</legend>
+            <label class="drop">
+              <input type="file" accept="image/*" multiple id="files">
+              <svg class="i" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+              <b>Glissez vos photos ou choisissez-les</b>
+              <span>Jusqu'à 6 photos. Le tableau électrique et la zone concernée sont les plus utiles.</span>
+            </label>
+            <ul class="thumbs" id="thumbs"></ul>
+          </fieldset>
+          <fieldset class="wst" data-st="5">
+            <legend>5. Vos coordonnées</legend>
+            <div class="row2">
+              <label class="fld"><span>Nom</span><input name="nom" autocomplete="name" required></label>
+              <label class="fld"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            </div>
+            <label class="fld"><span>E-mail (facultatif)</span><input name="email" type="email" autocomplete="email"></label>
+            <label class="check"><input type="checkbox" name="rgpd" required><span>J'accepte que mes informations soient utilisées pour être recontacté au sujet de ma demande.</span></label>
+          </fieldset>
+          <div class="wst wdone" data-st="6">
+            <div class="done__ic"><svg class="i" viewBox="0 0 24 24"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg></div>
+            <h2 class="h3">Demande prête à être envoyée</h2>
+            <p class="body">Dans le site final, elle sera transmise à Alban et enregistrée dans Sovario CRM. Ici, l'envoi est simulé : rien n'est transmis.</p>
+            <details class="payload"><summary>Voir les données préparées pour Sovario</summary><pre id="payload"></pre></details>
+            <button type="button" class="btn btn--line" id="wizReset">Recommencer</button>
+          </div>
+          <p class="wiz__err" id="wizErr" role="alert"></p>
+          <div class="wiz__nav">
+            <button type="button" class="btn btn--line" id="wizPrev">Retour</button>
+            <button type="button" class="btn btn--orange" id="wizNext">Continuer</button>
+          </div>
+        </form>
+      </div>
+      <aside class="wiz__side">
+        <h2 class="h4">Votre demande</h2>
+        <dl class="sum" id="sum"></dl>
+        <div class="wiz__help">
+          <p>Plus simple au téléphone ?</p>
+          <a class="btn btn--dark" href="tel:+33613476276">06 13 47 62 76</a>
+          <button type="button" class="btn btn--line" data-open-callback>Être rappelé</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ PARCOURS PANNE ============================ -->
+<main class="view" data-view="panne" hidden>
+  <section class="band carbon pn">
+    <div class="wrap pn__grid">
+      <div>
+        <p class="sim sim--light">Maquette · parcours de démonstration</p>
+        <h1 class="h2 h2--light">Une panne ? Répondez, on vous guide.</h1>
+        <p class="lead lead--light">Ce parcours donne les bons réflexes de sécurité. Il ne remplace pas l'intervention d'un électricien.</p>
+        <div class="pn__sos"><svg class="i" viewBox="0 0 24 24"><path d="M12 21c-3.9 0-7-2.8-7-6.6 0-4.6 4.7-6.6 4.2-11.4 3 1.6 5 4.4 4.8 7.6 1-.6 1.6-1.6 1.8-2.9 1.7 1.6 3.2 4 3.2 6.7 0 3.8-3.1 6.6-7 6.6Z"/></svg><p>Fumée, flammes ou étincelles : éloignez-vous et appelez le <b>18</b> ou le <b>112</b>.</p></div>
+      </div>
+      <div class="pn__card" id="pnCard" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<!-- PIED DE PAGE -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__cta">
+      <h2 class="ft__h">Parlons de votre projet.</h2>
+      <div class="ft__btns">
+        <a class="btn btn--orange" href="#devis">Demander un devis</a>
+        <button type="button" class="btn btn--line-light" data-open-callback>Être rappelé</button>
+        <a class="ft__tel" href="tel:+33613476276">06 13 47 62 76</a>
+      </div>
+    </div>
+    <img class="ft__logo" src="img/logo-chopelec.webp" alt="Chop'Elec, électricité générale, 89110 Aillant-sur-Tholon" width="680" height="252">
+    <svg class="ft__sig" viewBox="0 0 1200 220" aria-hidden="true">
+      <g fill="none" stroke-width="3" class="draw">
+        <rect x="6" y="6" width="1188" height="208" rx="104" stroke="#2C64E0"/>
+        <rect x="16" y="16" width="1168" height="188" rx="94" stroke="#E2442F"/>
+        <rect x="26" y="26" width="1148" height="168" rx="84" stroke="#F2C230"/>
+        <rect x="36" y="36" width="1128" height="148" rx="74" stroke="#9AA0A6"/>
+      </g>
+      <text x="600" y="146" text-anchor="middle" class="ft__wm">CHOP<tspan fill="#FF5C00">ʼ</tspan>ELEC</text>
+    </svg>
+    <div class="ft__cols">
+      <div><h3>Chop'Elec</h3><p>Électricité générale<br>4 Grande Rue Saint-Antoine<br>89110 Montholon</p><p><a href="mailto:chop.elec89@gmail.com">chop.elec89@gmail.com</a><br><a href="tel:+33613476276">06 13 47 62 76</a></p></div>
+      <div><h3>Prestations</h3><p><a href="#prestation">Tableau électrique</a><br><a href="#maison">Installation</a><br><a href="#maison">Rénovation</a><br><a href="#maison">Éclairage</a><br><a href="#panne">Dépannage</a></p></div>
+      <div><h3>Le site</h3><p><a href="#realisations">Réalisations</a><br><a href="#avis">Avis clients</a><br><a href="#zones">Zones d'intervention</a><br><a href="#conseils">Conseils</a><br><a href="#faq">FAQ</a></p></div>
+      <div><h3>Horaires</h3><p>À confirmer avec l'artisan. La fiche Google indique une ouverture 24h/24.</p></div>
+    </div>
+    <p class="ft__legal">© 2026 Chop'Elec, entreprise individuelle · SIRET 943 223 669 00012 · Mentions légales · Confidentialité · Maquette : contenus à valider avec l'artisan.</p>
+  </div>
+</footer>
+
+<!-- Barre d'actions mobile -->
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="tel:+33613476276"><svg class="i" viewBox="0 0 24 24"><path d="M5 3h3.5l1.5 4.5-2 1.5a11 11 0 0 0 7 7l1.5-2L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Appeler</a>
+  <a href="#devis" class="mbar__main">Devis</a>
+  <a href="#panne"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4.5M12 17.5h.01"/></svg>Panne</a>
+</nav>
+
+<!-- Demande de rappel -->
+<div class="modal" id="cb" hidden role="dialog" aria-modal="true" aria-labelledby="cbT">
+  <div class="modal__bg" data-close></div>
+  <div class="modal__box">
+    <button type="button" class="modal__x" data-close aria-label="Fermer"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <form id="cbForm" novalidate>
+      <p class="sim">Maquette · Sovario Smart Call simulé</p>
+      <h2 class="h3" id="cbT">Être rappelé par Alban</h2>
+      <label class="fld"><span>Prénom et nom</span><input name="nom" autocomplete="name" required></label>
+      <label class="fld"><span>Téléphone</span><input name="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <p class="wq">Quand vous rappeler ?</p>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="slot" value="Dès que possible" checked><span>Dès que possible</span></label>
+        <label class="chip"><input type="radio" name="slot" value="Matin"><span>Matin</span></label>
+        <label class="chip"><input type="radio" name="slot" value="Après-midi"><span>Après-midi</span></label>
+        <label class="chip"><input type="radio" name="slot" value="Fin de journée"><span>Fin de journée</span></label>
+      </div>
+      <p class="wiz__err" id="cbErr" role="alert"></p>
+      <button class="btn btn--orange btn--full" type="submit">Demander un rappel</button>
+    </form>
+    <div class="cb__ok" hidden>
+      <div class="done__ic"><svg class="i" viewBox="0 0 24 24"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg></div>
+      <h2 class="h3">Demande de rappel enregistrée (simulation)</h2>
+      <p class="body">Dans le site final, elle déclenchera un rappel via Sovario Smart Call et une fiche dans le CRM.</p>
+      <button type="button" class="btn btn--line" data-close>Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
